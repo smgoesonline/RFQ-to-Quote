@@ -1,0 +1,49 @@
+PAGE 1
+SKU-1001|ball bearing|20|chrome steel|674|57
+SKU-1002|ball bearing|20|stainless steel|45|379
+SKU-1003|ball bearing|25|chrome steel|301|125
+SKU-1004|ball bearing|25|stainless steel|248|71
+SKU-1005|ball bearing|30|chrome steel|774|52
+SKU-1006|ball bearing|30|stainless steel|712|379
+SKU-1007|ball bearing|35|chrome steel|578|44
+SKU-1008|ball bearing|35|stainless steel|624|216
+
+PAGE 2
+SKU-1009|oil seal|20|nitrile|52|15
+SKU-1010|oil seal|20|viton|115|111
+SKU-1011|oil seal|25|nitrile|258|258
+SKU-1012|oil seal|25|viton|636|13
+SKU-1013|oil seal|30|nitrile|594|101
+SKU-1014|oil seal|30|viton|753|332
+SKU-1015|oil seal|35|nitrile|738|279
+SKU-1016|oil seal|35|viton|449|112
+
+PAGE 3
+SKU-1017|hex bolt|6|stainless steel|479|301
+SKU-1018|hex bolt|6|zinc plated steel|304|414
+SKU-1019|hex bolt|8|stainless steel|26|388
+SKU-1020|hex bolt|8|zinc plated steel|845|81
+SKU-1021|hex bolt|10|stainless steel|734|216
+SKU-1022|hex bolt|10|zinc plated steel|368|142
+SKU-1023|hex bolt|12|stainless steel|179|110
+SKU-1024|hex bolt|12|zinc plated steel|801|172
+
+PAGE 4
+SKU-1025|v-belt|900|rubber|124|47
+SKU-1026|v-belt|900|neoprene|409|49
+SKU-1027|v-belt|1000|rubber|387|433
+SKU-1028|v-belt|1000|neoprene|372|309
+SKU-1029|v-belt|1200|rubber|290|413
+SKU-1030|v-belt|1200|neoprene|64|373
+SKU-1031|v-belt|1400|rubber|490|274
+SKU-1032|v-belt|1400|neoprene|147|498
+
+PAGE 5
+SKU-1033|gate valve|15|brass|407|40
+SKU-1034|gate valve|15|stainless steel|585|150
+SKU-1035|gate valve|25|brass|869|321
+SKU-1036|gate valve|25|stainless steel|653|453
+SKU-1037|gate valve|40|brass|390|295
+SKU-1038|gate valve|40|stainless steel|216|360
+SKU-1039|gate valve|50|brass|91|23
+SKU-1040|gate valve|50|stainless steel|697|116
